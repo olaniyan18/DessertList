@@ -1,0 +1,26 @@
+/** @format */
+@import url("https://fonts.googleapis.com/css2?family=Red+Hat+Text:ital,wght@0,300..700;1,300..700&display=swap");
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--color-rose2);
+}
+
+body::-webkit-scrollbar {
+  display: none;
+}
+
+:root {
+  --color-red: hsl(14, 86%, 42%);
+  --color-green: hsl(159, 69%, 38%);
+
+  --color-rose1: hsl(20, 50%, 98%);
+  --color-rose2: hsl(13, 31%, 94%);
+  --color-rose3: hsl(14, 25%, 72%);
+  --color-rose4: hsl(7, 20%, 60%);
+  --color-rose5: hsl(12, 20%, 44%);
+  --color-rose6: hsl(14, 65%, 9%);
+
+  --font-hat: "Red Hat Text";
+}
